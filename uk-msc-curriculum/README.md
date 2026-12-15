@@ -1,6 +1,6 @@
 # Independent Computer Science (ICS)
 
-Independent computer science study following a UK CS curriculum.
+I'm independently studying computer science at UK level 7 by following a standard CS curriculum.
 
 ## Curriculum
 
