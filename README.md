@@ -1,2 +1,3 @@
 # computer-science
-Independent computer science education.
+
+I'm independently studying computer science following a UK MSc curriculum.
