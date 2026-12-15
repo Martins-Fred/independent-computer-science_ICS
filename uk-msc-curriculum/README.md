@@ -1,6 +1,6 @@
 # Independent Computer Science (ICS)
 
-Independent computer science education following a UK MSc Computer Science (Conversion) curriculum.
+Independent computer science study following a UK CS curriculum.
 
 ## Curriculum
 
